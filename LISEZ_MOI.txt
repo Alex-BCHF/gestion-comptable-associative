@@ -1,0 +1,11 @@
+GESTION COMPTABLE ASSOCIATIVE - VERSION IPHONE / PWA
+
+1. Decompresser le ZIP.
+2. Sur GitHub, creer un depot PUBLIC sans donnees financieres et importer les 6 fichiers a la racine : index.html, manifest.webmanifest, sw.js et les trois PNG.
+3. Dans Settings > Pages, choisir Deploy from a branch, main, / (root), puis Save.
+4. Ouvrir l'adresse HTTPS fournie par GitHub Pages dans Safari sur iPhone.
+5. Partager > Sur l'ecran d'accueil > Ajouter (activer Ouvrir comme app web si propose).
+6. Dans Soldes & sauvegarde, exporter regulierement un JSON vers Fichiers/iCloud Drive.
+
+ATTENTION : le code de l'application sera public sur GitHub Pages, pas les donnees stockees dans le navigateur. Ne JAMAIS publier de sauvegarde JSON. Les donnees ne sont pas synchronisees. Un autre domaine ou appareil possede un autre stockage. Tester la restauration et le PDF sur votre iPhone avant utilisation reelle.
+La version HTML locale n'est pas le mode de lancement iPhone recommande.
